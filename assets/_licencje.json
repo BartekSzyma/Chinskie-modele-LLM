@@ -1,0 +1,9 @@
+{
+  "fig7_deepseek_v3_benchmark.png": {
+    "url": "https://arxiv.org/pdf/2412.19437",
+    "zrodlo": "DeepSeek-V3 Technical Report (arXiv:2412.19437), Fig. 1, DeepSeek-AI",
+    "licencja": "preprint arXiv - tylko do uzytku wlasnego/cytowania, NIE publikowac komercyjnie bez zgody",
+    "force": true,
+    "powod": "figura wewnatrz PDF, brak bezposredniego URL obrazu; wyrenderowana z oficjalnego preprintu"
+  }
+}

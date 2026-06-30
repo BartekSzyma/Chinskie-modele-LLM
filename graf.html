@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graf sieci powiązań - Chińskie modele LLM</title>
+<link rel="stylesheet" href="static/style.css">
+<script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+</head><body>
+<button id="menu-toggle" aria-label="Menu">&#9776;</button>
+<nav id="sidebar"><a class="nav-home" href="index.html">Chińskie modele LLM</a>
+<div class="nav-search"><input id="searchbox" type="search" placeholder="Szukaj... (/)" autocomplete="off"><div id="search-results"></div></div>
+<a class="nav-graf" href="graf.html">Graf sieci powiązań</a>
+<div class="nav-sec"><span class="nav-h">Sekcje</span><ol><li><a href="01-rama-narracyjna-chinskiego-ataku-na-llm.html">Rama narracyjna chińskiego ataku na LLM</a></li><li><a href="02-jak-dziala-destylacja-wiedzy-llm.html">Jak działa destylacja wiedzy LLM</a></li><li><a href="03-mapa-chinskich-labow-i-modeli-open-weight.html">Mapa chińskich labów i modeli open-weight</a></li><li><a href="04-zarzuty-dowody-i-wykrywanie-destylacji.html">Zarzuty, dowody i wykrywanie destylacji</a></li><li><a href="05-prawo-tos-i-obrona-techniczna.html">Prawo, ToS i obrona techniczna</a></li><li><a href="06-komodytyzacja-cen-i-ekonomia-dostepu.html">Komodytyzacja cen i ekonomia dostępu</a></li><li><a href="07-skutecznosc-i-udzial-w-uzyciu.html">Skuteczność i udział w użyciu</a></li><li><a href="08-geopolityka-chipy-i-implikacje-inwestycyjne.html">Geopolityka, chipy i implikacje inwestycyjne</a></li></ol></div>
+<div class="nav-sec"><span class="nav-h">Spółki - omówienie pełne</span><ul></ul></div>
+<div class="nav-sec"><span class="nav-h">Spółki - omówienie skrótowe</span><ul></ul></div>
+<div class="nav-sec"><span class="nav-h">Indeksy</span><ul><li><a href="raport-flat.html">Chińskie ataki na amerykańskie modele LLM: destylacja wiedzy oraz komodytyzacja cen i dostępu (modele open-weight)</a></li></ul></div></nav>
+<main>
+<article class="page" data-group="graf">
+<div class="crumbs"><span class="badge badge-moc">Graf</span></div>
+<div class="content">
+<h1>Graf sieci powiązań</h1>
+<p>Interaktywna mapa wszystkich notatek i powiązań między nimi. Kolor węzła oznacza typ
+(<span class="g-moc">mapa</span>, <span class="g-temat">sekcja</span>,
+<span class="g-spolka">spółka</span>, <span class="g-indeks">indeks</span>); rozmiar - liczbę powiązań.
+Kliknij węzeł, aby otworzyć notatkę. Przeciągaj, przewijaj, aby przybliżyć.</p>
+<div class="graf-legend">
+<span class="badge badge-moc">Mapa raportu</span>
+<span class="badge badge-temat">Sekcje (8)</span>
+<span class="badge badge-spolka">Spółki (0)</span>
+<span class="badge badge-indeks">Indeksy</span>
+</div>
+<div id="net"></div>
+</div>
+</article>
+</main>
+<script src="static/graph-data.js"></script>
+<script src="static/app.js"></script>
+<script src="static/graf.js"></script>
+</body></html>
